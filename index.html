@@ -1,0 +1,147 @@
+<html> 
+<head> 
+</head> 
+<body> 
+<marquee behavior ="scroll" direction ="up"> <h1><b>  DATA WAREHOUSE , DATA MINING ,DBMS </b> </h1></marquee><br><br> 
+<h2> 
+<nav> 
+<a href="#sps"> SPATIAL DATABASES , TEXT DATABASES </a>| 
+<a href="#datamining"> DATA MINING , WEB MINING </a>| 
+<a href="#outliers">  OUTLIERS ANALYSIS </a> | 
+<a href="#classificationaccuracy"> CLASSIFICATION ACCURACY </a> | 
+<a href="#dwh"> DATA WAREHOUSE ARCHITECTURE</a>| 
+<a href="#data-discretization">  DATA DISCRETIZATION </a> | 
+<a href="#etl"> ETL </a> | 
+<a href="#attributes">  ATTRIBUTES </a> | 
+<a href="#olap">  OLAP </a>| 
+<a href="#datamining types">  TYPES OF DATA MINING </a>
+</nav> 
+</h2> 
+<br> 
+<br> 
+<section id="sps"> 
+<a target="_blank" href="#Spatial databases , text databases">Spatial databases , text databases</a>   --- spatial databases are derived from geospatial consortium & used to draw 3d geometric shapes,<br> 
+ can add onto or modify existing 3d geometric shapes, observer re and endowed with 3d spatial indexes.<br> 
+  Text databases are available in word documents & text files & respond to Ad Hoc queries <br> 
+<a target="_blank" href="https://docs.oracle.com/en/database/oracle/oracle-database/26/spatl/spatial-information-and-data-mining-applications.html"><img src="https://docs.oracle.com/en/database/oracle/oracle-database/26/spatl/images/spatial_mining.jpg" alt="h" width ="350"  height ="350"></a> 
+<br> 
+<a target="_blank" href="https://www.geeksforgeeks.org/dbms/what-is-database/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20261127180451895645/types.webp" alt="g" width="350"  height ="350"></a> 
+<br> 
+</section> 
+<br>
+<section id="datamining" style="background-color :LightGreen"> 
+	While data mining --- offline structured text or numeric data where patterns gets matched , web mining ---- online unstructured & semi structured text & numeric data where patterns not matched . web usage mining where web data stored in web logs , web content mining that deals with semi structured hyper link of www & web structure<br> 
+ mining that deals with page layout of www. Challenges in web mining --- data segmentation<br><br>
+</section> 
+<br> 
+<section id="outliers"  style ="background-color:black">
+<font color="white"> 
+	Where the data has outliers , decision tree induction is used & binary trees are pruned to off-set<br> 
+ this kind of data in pre or post pruning , wherein post pruned trees are a reliable e.gs . a separate set of tuples<br> 
+ cannot be used to detect outliers as does not deal with training samples & does not address overfitted  data . outliers analysis<br> 
+ can include clustering or regression   testing & clustering is preferred than regression   testing <br><br> 
+</font> 
+<font color ="white"> 
+<a target="_blank"  href="https://www.geeksforgeeks.org/data-science/challenges-of-outlier-detection-in-data-mining/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/outlier.jpg" alt="g" width ="300" height="300"></a> 
+</font> 
+<br> 
+</section> 
+<br><br> 
+<section id="classificationaccuracy" > 
+<a target="_blank" href="https://www.geeksforgeeks.org/machine-learning/classification-in-data-mining/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20251210121527236757/binary_classification.webp" alt="g"  width="350"  height="350"></a> 
+<br> 
+</section> 
+<br> 
+<section id="dwh" style="background-color : blue"> 
+<font color ="white"> 
+	A dwh --- performs query + analysis, dwh is subject oriented essentially – non volatile- integrated – time variant<br> 
+ --- historical data . advocates BI  , there are some differences between a dwh & OLTP  database: <br> 
+</font> 
+<table width ="60%" border="1" bgcolor ="LightBlue"> 
+<thead> 
+<tr> 
+<th> 
+Dwh </th<th> 	Oltp </th> </tr></thead> 
+
+<tbody> 
+<tr><td> 
+
+Query , analysis </td.<td> 	Transactions </td></tr> 
+<tr><td> 
+Denormalized tables </td><td> 	Normalized tables</td></tr> 
+<tr><td> 
+ 
+Historical data </td><td>	Transient data</td></tr> 
+<tr><td> 
+BI  </td><td> 	Index of transactions processing </td></tr> 
+<tr> 
+<td> 
+Slice + dice data </td><td> 	Unlike </td></tr> 
+<tr><td> 
+Roll up , drill down </td.<td> 	Unlike</td></tr> 
+<tr><td>  
+Real time , federated , distributed</td><td> 	 Data marts etc </td></tr> 
+<tr><td> 
+e.gs Erwin , cognos ,power builder , informatica </td><td> 	e.gs data marts etc</td></tr> 
+<tr><td> 
+OLAP  based on dwh , performs faster indexing of precomputed summarized data </td><td> 	Unlike </td></tr> 
+</tbody> 
+</table> 
+<font color ="white"> 
+
+	A dwh --- 3 tier layered architecture that has following layers --- <br> 
+bottom layer --- centralized RDBMS  servers + MDDBMS ---  parallel processing + improved scalable ,<br> 
+ middle layer – OLAP, <br>  
+Top layer --- users programs that interact with OLAP  servers<br><br> 
+</font> 
+</section> 
+<br> 
+<section id="data-discretization" style="background-color :yellow"> 
+	Data discretization --- continuous range of attributes in  split ,merge or concept hierarchy that provides a hierarchy<br>
+ of attributes , finds use in  dimensional data reduction, data granularity levels <br><br> 
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20251129150110577068/equal_width_binning.webp" alt ="g"  width="350"  height ="350"> 
+<br> 
+</section>
+<br> 
+<section id="etl" >
+	ETL  is important pre processing in  case of data staging , data acquisition  components , <br> 
+enunciation to ETL  is data cleaning --- entails noise removal.  Data is thereafter extracted from   dwh --->  a database <br> 
+ extracted data is transformed .during load of data , dwh is essentially off line . 3 types of load ---- initial, incremental load , <br>
+full refresh . incremental load where changes occurs increment wise and initial load , where all tables get a full refresh <br>
+<a target="_blank"  href="https://www.analyticsvidhya.com/blog/2021/11/the-ultimate-guide-to-setting-up-an-etl-extract-transform-and-load-process-pipeline/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkLOomMF_lAfBBXfh6-IPGeoydlhCDxoYhcRCJJypRgZcLANUCOJe7j2g6&s=10" alt="g" width="400" height ="400"></a> 
+<br> 
+<br> 
+</section> 
+<br> 
+<section id="attributes" style="background-color : orange"> 
+Nominal attributes<br> 
+Data order Is not imp though imp is difference in  data intervals <br> 
+e.gs zip codes <br><br> 
+Ordinal attributes<br>  
+Data order is imp though not imp is difference in data intervals<br>  
+e.gs socio –economic status <br> <br> 
+Interval attributes<br>  
+Imp is data order + difference in   data intervals <br> 
+---- <br> <br> 
+Ratio attributes <br> 
+
+Imp is data order , difference in  data intervals , a 0.0 where 0.0 =”none” or no data<br>  
+e.gs enzymes , concentrations , temperatures in kelvin etc<br> <br> 
+</section> 
+<br> 
+<section id="olap"> 
+<a target="_blank"  href="https://www.shikhadeep.com.np/2021/12/olap-architecture.html"><img src="https://blogger.googleusercontent.com/img/a/AVvXsEhkUhDDVvyTvwhMkuRpZ18U4wvSdRB36AiMesnM8N4SR-OlnZ1rprTgVR22g5DMPlpt1kqV8WClL6redOOx-Ts6zUPqKjmrzSrsssb1ILVQq_tidr2rg40-15Z0m50JtcmA68jY6nj8ITu-gLk793HDar3grjMiUoyKGIf2d4otzU25eMVFjSFFNCVY=s16000" alt="g" width ="300"  height ="300"></a> 
+<br> 
+</section> 
+<br> 
+<section id ="datamining types" style="background-color:LightGrey"> 
+<a target="_blank"  href="https://jeevangupta.com/blog/data-and-ai/data-mining/exploring-the-key-concept-of-data-mining/"><img src="https://jeevangupta.com/wp-content/uploads/2023/09/Exploring-Core-Concept-of-Data-Mining.png" alt="g" width="400" height ="350"></a> 
+<br> 
+</section> 
+<br> 
+<iframe width ="500" height ="1800" src="occult121.github.io/dbms"></iframe> 
+<br><br> 
+</body> 
+</html> 
+
+
